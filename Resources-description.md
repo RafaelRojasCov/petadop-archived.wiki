@@ -68,7 +68,6 @@
 - dateCreated
 - status
 - description
-- idReview
 - idUser
 - idPost
 
@@ -77,6 +76,8 @@
 - dateCreated
 - description
 - score
+- idUser
+- idPost
 
 ## Comments
 - id
