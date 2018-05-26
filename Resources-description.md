@@ -57,6 +57,12 @@
 - dateFinished
 - status
 
+## Favorites
+- id
+- dateCreated
+- idUser
+- idPost
+
 ## Forms
 - id
 - dateCreated
