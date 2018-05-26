@@ -43,10 +43,12 @@
 - isSterilized
 - description
 - lastLocation
+- dateCreated
 - idRace
 
 ## AnimalPhotos
 - id
+- dateCreated
 - photo
 
 ## Posts
@@ -66,10 +68,47 @@
 
 ## Reviews
 - id
+- dateCreated
 - description
 - score
 
-## 
+## Comments
+- id
+- description
+- dateCreated
+- status
+- idUser
+- idPost
+
+## Reports
+- id
+- description
+- dateCreated
+- status
+- idUser
+- idPost
+
+## Notifications
+- id
+- description
+- dateCreated
+- status
+- idUser
+- idPost
+
+## FormQuestions
+- id
+- question
+- dateCreated
+
+## FormAnswers
+- id
+- answer
+- dateCreated
+- idFormQuestions
+- idPost
+
+// revisar el sistema de como será: Questions, Answers, Forms & Posts.
 
 
 
